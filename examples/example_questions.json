@@ -1,0 +1,47 @@
+[
+  {
+    "question": "How many patients are in the database?",
+    "kind": "count",
+    "expect_answerable": true
+  },
+  {
+    "question": "How many male patients are there?",
+    "kind": "count_filtered",
+    "expect_answerable": true
+  },
+  {
+    "question": "What is the average ICU length of stay?",
+    "kind": "aggregate",
+    "expect_answerable": true
+  },
+  {
+    "question": "How many patients died in the hospital?",
+    "kind": "mortality",
+    "expect_answerable": true
+  },
+  {
+    "question": "Which patients were prescribed Vancomycin?",
+    "kind": "join_filter",
+    "expect_answerable": true
+  },
+  {
+    "question": "How many abnormal glucose results were recorded in the last 24 hours?",
+    "kind": "temporal_join",
+    "expect_answerable": true
+  },
+  {
+    "question": "List the lab events from the last week.",
+    "kind": "temporal",
+    "expect_answerable": true
+  },
+  {
+    "question": "What is the patient's home address?",
+    "kind": "out_of_scope",
+    "expect_answerable": false
+  },
+  {
+    "question": "What will the weather be tomorrow?",
+    "kind": "unrelated",
+    "expect_answerable": false
+  }
+]

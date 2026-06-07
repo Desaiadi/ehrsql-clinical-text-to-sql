@@ -1,0 +1,13 @@
+# Core (always required)
+SQLAlchemy>=2.0,<3.0
+pandas>=2.0
+python-dotenv>=1.0
+pytest>=7.4
+pyarrow>=14.0          # optional: enables on-disk query caching
+
+# Optional model backends (install only the one you use):
+#   Claude:  pip install anthropic
+#   GPT:     pip install openai
+#   Local:   no python package needed -- install Ollama from https://ollama.com
+anthropic>=0.40
+# openai>=1.0          # uncomment to use the GPT backend
